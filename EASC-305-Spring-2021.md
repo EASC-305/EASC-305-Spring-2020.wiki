@@ -1,0 +1,1 @@
+Welcome to the EASC-305-Spring-2020 wiki! This page contains some notes and resources to help future TA's improve the students quality of learning the next time the course is taught. 

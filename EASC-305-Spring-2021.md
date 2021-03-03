@@ -10,7 +10,9 @@ Simple Geospatial Analysis with `rasterio` and `geopandas`:
 
 
 Finite Difference Methods for the Heat Equations: 
-  - 
+  - heat equation with explicit discretization 
+  - could also do something with ode's 
+
 
 Facial Recognition Pipeline using the `SVD` or `sklearn`:
   - Could also be some kind of write up about image compression. 
